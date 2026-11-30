@@ -31,7 +31,7 @@
 ########################
 # Stage 1 — build binary
 ########################
-FROM golang:1.27.4-bookworm@sha256:4fa7c968ba93f1635670522dbb01a2c78150443e1385746924566079f36570ea AS build
+FROM golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34 AS build
 # The builder image carries exactly the Go that go.mod names, and the org
 # guard (check-go-toolchain.sh, .github#22) fails a PR where they differ.
 # GOTOOLCHAIN=local makes a mismatch fail the build instead of downloading a
